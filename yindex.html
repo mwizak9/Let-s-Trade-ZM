@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MECOSE | Merit Counseling and Training Services Zambia</title>
+<meta name="description" content="Faith-based, confidential counseling in Lusaka, Zambia. Individual, marriage, premarital, family, youth counseling and training. Call 0979 400 373">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:Poppins,sans-serif;color:#16233f;background:#fff;line-height:1.6}
+:root{--navy:#071d49;--gold:#d9a51f;--gold2:#f5c542;--cream:#fff8e6}
+a{text-decoration:none;color:inherit}.wrap{max-width:1180px;margin:auto;padding:0 20px}
+.top{background:var(--navy);color:#fff;font-size:13px;padding:8px 0}.top .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{position:sticky;top:0;background:#fff;z-index:10;box-shadow:0 2px 15px #0002}
+nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.logo{display:flex;gap:10px;align-items:center}.mark{width:52px;height:52px;border-radius:50%;background:radial-gradient(circle at 50% 35%,#fff 0 18%,var(--gold2) 19% 45%,var(--navy) 46%);display:grid;place-items:center;color:#c0392b;font-size:26px;border:3px solid var(--gold)}
+.logo b{font-family:"Playfair Display",serif;font-size:26px;color:var(--navy);line-height:1}.logo small{display:block;font-size:9px;letter-spacing:1.5px;color:#8a6d1a;font-weight:700}
+.links{display:flex;gap:22px;font-weight:600;font-size:14px}.btn{display:inline-block;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#201600;padding:12px 22px;border-radius:30px;font-weight:700;border:0;cursor:pointer}
+.btn.green{background:#22b85c;color:#fff}
+.hero{background:linear-gradient(90deg,#041233 0%,#071d49 48%,#071d4933),url('https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=1600&auto=format&fit=crop') center/cover;color:#fff;padding:85px 0 75px}
+.pill{display:inline-block;border:1px solid var(--gold);color:var(--gold2);padding:6px 14px;border-radius:20px;font-size:12px;letter-spacing:2px;font-weight:700}
+h1,h2{font-family:"Playfair Display",serif;line-height:1.12}h1{font-size:clamp(38px,6vw,64px);max-width:620px;margin:18px 0}h1 span{color:var(--gold2);font-style:italic}
+.hero p{max-width:560px;color:#e8edf7}.row{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap}
+section{padding:65px 0}.kicker{text-align:center;color:var(--gold);letter-spacing:3px;font-size:12px;font-weight:800}
+h2{text-align:center;font-size:clamp(30px,4vw,44px);color:var(--navy)}h2 span{color:var(--gold);font-style:italic}
+.sub{text-align:center;color:#5b657a;margin:10px auto 34px;max-width:700px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.card{background:#fff;border:1px solid #e8e2d2;border-top:4px solid var(--gold);border-radius:16px;padding:26px;box-shadow:0 8px 25px #071d4912}
+.card .icon{font-size:34px}.card h3{color:var(--navy);margin:10px 0 6px}.card p{color:#5b657a;font-size:14px}.card a{color:#9a7410;font-weight:700;font-size:14px}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}.trust div{padding:20px;background:#f7f9fd;border-radius:14px}.trust b{color:var(--navy);display:block}
+.training{background:linear-gradient(90deg,var(--navy) 55%,#071d4966),url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1600&auto=format&fit=crop') center/cover;color:#fff}
+.training h2{text-align:left;color:#fff}.training p{max-width:560px;color:#e8edf7}.checks{display:flex;gap:18px;flex-wrap:wrap;margin:20px 0;font-size:14px}
+.quote{background:var(--cream);text-align:center}.quote blockquote{font-family:"Playfair Display",serif;font-size:clamp(24px,4vw,38px);color:var(--navy);max-width:850px;margin:15px auto}.quote cite{color:#9a7410;font-weight:700}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}.gallery img{width:100%;height:100%;object-fit:cover;border-radius:14px;box-shadow:0 8px 25px #0002;cursor:pointer}
+.cat{margin:28px 0}.cat h3{color:var(--navy);font-family:"Playfair Display",serif;font-size:24px;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;background:#fff;box-shadow:0 8px 25px #071d4912;border-radius:12px;overflow:hidden}
+th{background:var(--navy);color:#fff;text-align:left;padding:12px}td{padding:12px;border-top:1px solid #eee;font-size:14px}
+td:last-child{font-weight:800;color:#9a7410;white-space:nowrap}tbody tr:hover{background:var(--cream);cursor:pointer}
+.booking{background:var(--navy);color:#fff}.booking h2{color:#fff}form{max-width:760px;margin:auto;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+input,select,textarea{width:100%;padding:14px;border-radius:10px;border:0;font-family:inherit}textarea{grid-column:1/-1}form .btn{grid-column:1/-1;font-size:16px}
+footer{background:#041233;color:#cfd8ec;padding:38px 0;text-align:center}.wa{position:fixed;right:18px;bottom:18px;background:#22b85c;color:#fff;padding:14px 18px;border-radius:30px;font-weight:800;box-shadow:0 8px 25px #0004;z-index:20}
+@media(max-width:850px){.links{display:none}.grid{grid-template-columns:1fr 1fr}.trust{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.grid,form{grid-template-columns:1fr}.gallery{grid-template-columns:1fr 1fr}.hero{padding:60px 0}.top{display:none}th:nth-child(2),td:nth-child(2){display:none}}
+</style></head><body>
+
+<div class="top"><div class="wrap"><span>📍 Lusaka, Zambia | In-Person & Online</span><span>Mon to Fri 08:00 to 17:00 | Sat 08:00 to 13:00</span><span>📞 <a href="tel:+260979400373">0979 400 373</a> / <a href="tel:+260960747484">0960 747 484</a> / <a href="tel:+260955900327">0955 900 327</a></span></div></div>
+
+<header><div class="wrap"><nav>
+<a class="logo" href="#"><span class="mark">♥</span><span><b>MECOSE</b><small>MERIT COUNSELING<br>AND TRAINING SERVICES</small></span></a>
+<div class="links"><a href="#home">Home</a><a href="#services">Services</a><a href="#training">Training</a><a href="#awareness">Awareness</a><a href="#prices">Prices</a><a href="#contact">Contact</a></div>
+<a class="btn" href="#book">Book Now →</a></nav></div></header>
+
+<main id="home" class="hero"><div class="wrap">
+<span class="pill">✝ FAITH-BASED • PROFESSIONAL • CONFIDENTIAL</span>
+<h1>Counseling for a <span>Healthy Mind</span> and Growth</h1>
+<p><b>Mental Wellness. Better Choices. A Brighter Future.</b><br>Compassionate, faith-based counseling and practical training to help individuals, couples and families thrive.</p>
+<div class="row"><a class="btn" href="#book">📅 Book a Session</a><a class="btn green" href="https://wa.me/260979400373?text=Hello%20MECOSE,%20I%20would%20like%20to%20book%20a%20counseling%20session.">💬 WhatsApp Us</a></div>
+<p style="margin-top:22px">★★★★★ Trusted by individuals, families<br>& organisations across Zambia</p>
+</div></main>
+
+<section><div class="wrap"><div class="trust">
+<div>🛡️<b>Confidential</b>Your privacy is protected</div><div>✝️<b>Faith-Based</b>Guided by Christian values</div>
+<div>🎓<b>Professional</b>Qualified & experienced</div><div>💻<b>In-Person and Online</b>Flexible sessions anywhere</div>
+</div></div></section>
+
+<section id="services" style="padding-top:10px"><div class="wrap">
+<p class="kicker">OUR SERVICES</p><h2>Counseling <span>Services</span></h2><p class="sub">Support for every season of life, delivered with care, faith and professionalism.</p>
+<div class="grid" id="serviceGrid"></div></div></section>
+
+<section id="training" class="training"><div class="wrap">
+<span class="pill">TRAINING INSTITUTE</span><h2>Psychosocial Counseling Certificate</h2>
+<p><b>🕐 3 Months &nbsp;|&nbsp; Fee: $200</b><br>Gain practical skills to support others with confidence and compassion. Ideal for church workers, teachers, community leaders and aspiring counselors.</p>
+<div class="checks"><span>✓ Faith-integrated curriculum</span><span>✓ Qualified facilitators</span><span>✓ Certificate on completion</span></div>
+<a class="btn" href="https://wa.me/260979400373?text=Hello%20MECOSE,%20I%20want%20details%20about%20the%20Psychosocial%20Counseling%20Certificate%20($200).">View Training Details →</a>
+</div></section>
+
+<section id="awareness" class="quote"><div class="wrap">
+<p class="kicker">QUOTE OF THE DAY</p><blockquote id="quoteText"></blockquote><cite id="quoteRef"></cite>
+<p style="margin-top:16px">Your Health is Your Wealth. Counseling helps you understand, change and grow for a better life.</p>
+<div class="gallery" id="gallery"></div>
+</div></section>
+
+<section id="prices"><div class="wrap">
+<p class="kicker">PRICE CATALOG</p><h2>Services & <span>Prices (USD)</span></h2>
+<p class="sub">In-person and online by appointment. Churches booking 2+ seminars get 20% discount. Packages paid upfront save $20 to $40. Special rates for students and low-income on request. Tap any row to book on WhatsApp.</p>
+<div id="catalog"></div>
+</div></section>
+
+<section id="book" class="booking"><div class="wrap">
+<p class="kicker">BOOK A SESSION</p><h2>Start Your Healing Journey</h2><p class="sub" style="color:#cfd8ec">Fill this form, it opens WhatsApp with your booking ready to send. Confidential.</p>
+<form onsubmit="book(event)">
+<input id="name" required placeholder="Your full name"><input id="phone" required placeholder="Phone / WhatsApp number">
+<select id="service" required><option value="">Select service</option><option>Individual Counseling</option><option>Marriage Counseling</option><option>Premarital Counseling</option><option>Family Counseling</option><option>Youth and Teen Counseling</option><option>Alcohol and Drugs Counseling</option><option>Training Programme</option></select>
+<select id="mode"><option>In-Person, Lusaka</option><option>Online</option></select>
+<input id="date" type="date"><input id="time" type="time">
+<textarea id="msg" rows="3" placeholder="Briefly, how can we help? (optional)"></textarea>
+<button class="btn">Send Booking on WhatsApp →</button></form>
+</div></section>
+
+<section id="contact"><div class="wrap" style="text-align:center">
+<h2>Contact <span>MECOSE</span></h2>
+<p class="sub">Merit Counseling and Training Services, Lusaka, Zambia<br>
+📞 <a href="tel:+260979400373"><b>0979 400 373</b></a> &nbsp;|&nbsp; <a href="tel:+260960747484"><b>0960 747 484</b></a> &nbsp;|&nbsp; <a href="tel:+260955900327"><b>0955 900 327</b></a><br>
+✉️ <a href="mailto:freelanceaugustine@gmail.com">freelanceaugustine@gmail.com</a></p>
+<a class="btn green" href="https://wa.me/260979400373">💬 Chat on WhatsApp</a>
+<p style="margin-top:30px;font-family:'Playfair Display',serif;font-size:22px;color:var(--navy)">“The mind renewed is a life transformed.<br>Let us walk with you towards healing and growth.”</p>
+<p style="color:#9a7410;font-weight:700">— MECOSE TEAM</p></div></section>
+
+<footer><div class="wrap"><b style="color:#fff;font-family:'Playfair Display',serif;font-size:24px">MECOSE</b><br>
+Merit Counseling and Training Services, Lusaka, Zambia<br>
+0979 400 373 / 0960 747 484 / 0955 900 327<br>
+<small>© <span id="year"></span> MECOSE. Counseling for a Healthy Mind and Growth.</small></div></footer>
+<a class="wa" href="https://wa.me/260979400373">💬 WhatsApp</a>
+
+<script>
+const services=[
+["👤","Individual Counseling","Personal support for stress, anxiety, grief and life challenges. From $50."],
+["💍","Marriage Counseling","Strengthen your relationship, communication and bond. From $65."],
+["🤝","Premarital Counseling","Prepare for a strong, God-centered marriage. Full program $450."],
+["👨‍👩‍👧","Family Counseling","Restore harmony and understanding at home. From $60."],
+["🧑‍🎓","Youth and Teen Counseling","Guidance for teens facing pressure, identity and choices. From $40."],
+["🕊️","Alcohol and Drugs Counseling","Hope, healing and recovery support for individuals and families."]];
+document.getElementById('serviceGrid').innerHTML=services.map(s=>`<div class="card"><div class="icon">${s[0]}</div><h3>${s[1]}</h3><p>${s[2]}</p><br><a href="#prices">See prices →</a></div>`).join('');
+
+document.getElementById('gallery').innerHTML=[1,2,3,4,5,6,7,8,9].map(i=>`<img src="quote${i}.jpg" alt="MECOSE Quote of the Day ${i}" loading="lazy" onerror="this.remove()" onclick="window.open(this.src)">`).join('');
+
+const quotes=[
+["Some learned behaviours can be unlearned through Counseling.","Romans 12:2"],
+["Never marry beauty, but Character. Marriage is beautiful when God is at the centre.","Ecclesiastes 4:12"],
+["Push and never give up, because God will never give up on you.","Psalm 55:22"],
+["After a hard day's work, your mind also needs rest.","Psalm 127:2"],
+["Bad company corrupts good character. Choose good friends and godly company.","1 Corinthians 15:33"],
+["Above all, love each other deeply, because love covers a multitude of sins.","1 Peter 4:8"],
+["The fear of the Lord is the beginning of Wisdom.","Proverbs 9:10"]];
+const q=quotes[Math.floor(Date.now()/86400000)%quotes.length];
+quoteText.textContent="“"+q[0]+"”";quoteRef.textContent=q[1];year.textContent=new Date().getFullYear();
+
+const catalog=[
+["👤 Individual Counseling",[
+["Single Session","Personal guidance, stress, grief, spiritual growth","60 mins","$50"],
+["4 Session Package","Ongoing support for deeper healing","4 weeks","$200"],
+["8 Session Package","Intensive journey with structured goals","8 weeks","$450"],
+["Pep Consultancy","Quick analytical consultancy","25 mins","$18"]]],
+["🤝 Premarital Counseling",[
+["Full Premarital Program","Courtship, communication, conflict, finances, spiritual unity, family planning","10 sessions","$450 / couple"],
+["Express Premarital Course","For couples with limited time before wedding","5 sessions","$500 / couple"],
+["Assessment / Feedback","Compatibility and readiness evaluation","1 session","$60 / couple"]]],
+["💍 Marriage Counseling",[
+["Marriage Counseling","Conflict resolution, communication","75 mins","$65 / couple"],
+["5 Session Marriage Package","Focused marital restoration plan","5 weeks","$230 / couple"],
+["Intensive Marriage Counseling","Extended deep-dive session","3 hours","$200 / couple"]]],
+["👨‍👩‍👧 Family Counseling",[
+["Family Session","Parent, child or whole family","75 mins","$60"],
+["4 Session Family Plan","Structured family healing process","4 weeks","$200"]]],
+["🧑‍🎓 Youth & Teen Counseling",[
+["Teen Counseling Session","Emotional and behavioral guidance","60 mins","$40"],
+["4 Session Youth Package","Confidence, purpose and discipline coaching","4 weeks","$150"]]],
+["🎓 Training & Workshops",[
+["One Day Marriage Seminar","Communication, love language, conflict tools","1 day","$400"],
+["Couples Retreat Teaching","Multi-session relationship enrichment","2 to 3 days","$800"],
+["Servant Leadership Training","Biblical leadership principles","1 day","$400"],
+["Church Workers Training","Ushers, counselors, ministry helps","1 day","$280"],
+["Pastoral Care & Counseling Skills","Training leaders to care for members","2 days","$800"],
+["Godly Parenting Seminar","Discipline, communication, raising responsible children","1 day","$400"],
+["Teen Parenting Workshop","Understanding and guiding teenagers","1 day","$300"],
+["Discovering Purpose Seminar","Identity, gifts and calling","1 day","$250"],
+["Emotional Healing Workshop","Overcoming past wounds","1 day","$300"],
+["Confidence & Self-Esteem Training","Building a healthy self image","1 day","$30"],
+["Psychosocial Counseling Certificate","Full certificate course for counselors","3 months","$200"]]]
+];
+document.getElementById('catalog').innerHTML=catalog.map(c=>`
+<div class="cat"><h3>${c[0]}</h3><table>
+<thead><tr><th>Service</th><th>Description</th><th>Duration</th><th>Fee</th></tr></thead><tbody>
+${c[1].map(r=>`<tr onclick="location.href='https://wa.me/260979400373?text=${encodeURIComponent('Hello MECOSE, I want to book: '+r[0]+' ('+r[3]+')')}'"><td><b>${r[0]}</b></td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('')}
+</tbody></table></div>`).join('');
+
+function book(e){e.preventDefault();
+const t=`Hello MECOSE, I would like to book a session.%0A%0AName: ${encodeURIComponent(name.value)}%0APhone: ${encodeURIComponent(phone.value)}%0AService: ${encodeURIComponent(service.value)}%0AMode: ${encodeURIComponent(mode.value)}%0ADate: ${date.value} ${time.value}%0AMessage: ${encodeURIComponent(msg.value)}`;
+location.href="https://wa.me/260979400373?text="+t;}
+</script></body></html>
